@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Honk&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sigmar+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lateef:wght@200;300;400;500;600;700;800&display=swap");
+h1 {
+  color: plum;
+  text-decoration: wavy;
+  text-align: center;
+  font-family: Honk;
+  font-size: 50px;
+}
+p {
+  font-family: "Sigmar One", sans-serif;
+}
+.second {
+  font-style: "serif";
+}
+.third {
+  font-family: "Imperial Script";
+  color: darkred;
+  text-shadow: 2px 2px black;
+  font-size: 20px;
+}
+.fifth {
+  font-family: "Lateef", serif;
+  font-weight: 600;
+  font-style: normal;
+}
